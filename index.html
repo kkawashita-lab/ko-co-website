@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<meta name="description" content="KO&COのミッション。日本の食料自給率を、1%引き上げる。">
+<title>KO&CO｜日本の食料自給率を、1%引き上げる。</title>
+<style>
+html.opening-pending .opening{display:grid;position:fixed;inset:0;z-index:4;place-items:center;background:#f1faff;color:#103453;pointer-events:none;mask-image:none}
+html.opening-pending .opening-loader{display:grid;justify-items:center;gap:23px;animation:none}
+html.opening-pending .opening-loader img{width:clamp(105px,10vw,145px);height:auto}
+html.opening-pending .progress{font:800 clamp(34px,5vw,58px) Arial,sans-serif;font-variant-numeric:tabular-nums}
+html.opening-pending .opening-water,html.opening-pending .opening-copy,html.opening-pending .opening-dot{display:none}
+</style>
+<script>
+  const isHomeReload = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  if (isHomeReload) {
+    history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  }
+  if (!location.hash || location.hash === '#top') {
+    document.documentElement.classList.add('opening-pending');
+    // Let the page become visible if the main script fails to load.
+    window.setTimeout(() => document.documentElement.classList.remove('opening-pending'), 8000);
+  }
+</script>
+<link rel="stylesheet" href="style.css?v=section-labels">
+<script defer src="main.js?v=reload-to-top"></script>
+<script defer src="navigation.js?v=plain-business"></script>
+<script defer src="about-reveal.js"></script>
+<link rel="stylesheet" href="showcase.css?v=washi-soft-line">
+<script defer src="showcase.js?v=blue-line-background?v=visible-progress"></script>
+<link rel="stylesheet" href="metrics.css?v=content-alignment">
+<link rel="stylesheet" href="instagram-feed.css?v=green-ring-profile-restored">
+<script defer src="instagram-feed.js?v=logo-account-picker"></script>
+<link rel="stylesheet" href="footer-legal.css?v=home-footer"><link rel="icon" href="favicon.ico?v=k1" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=k1">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=k1">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png?v=k1">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=k1">
+</head>
+<body>
+<div class="opening" aria-hidden="true">
+  <div class="opening-water">
+    <div class="opening-wave opening-wave-back">
+      <svg viewBox="0 0 1200 32" preserveAspectRatio="none">
+        <path d="M0 16 Q75 -12 150 16 T300 16 T450 16 T600 16 T750 16 T900 16 T1050 16 T1200 16 V32 H0 Z"/>
+      </svg>
+    </div>
+    <div class="opening-wave opening-wave-front">
+      <svg viewBox="0 0 1200 32" preserveAspectRatio="none">
+        <path d="M0 16 Q75 44 150 16 T300 16 T450 16 T600 16 T750 16 T900 16 T1050 16 T1200 16 V32 H0 Z"/>
+      </svg>
+    </div>
+  </div>
+  <div class="opening-loader">
+    <img src="logo.webp" alt="" width="612" height="184">
+    <span class="progress">0%</span>
+  </div>
+  <div class="opening-copy">
+    <div class="opening-line">日本の食料自給率を、</div>
+    <div class="opening-line">1%引き上げる。</div>
+  </div>
+  <div class="opening-dot"></div>
+</div>
+<header class="site-header">
+  <a href="#top" class="brand"><img src="logo.webp" alt="KO&amp;CO" width="612" height="184"></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニュー"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="メインナビゲーション">
+    <div class="nav-group">
+      <a class="nav-label" href="#top" aria-current="page">ホーム <small lang="en">Home</small></a>
+      <a class="nav-label nav-franchise" href="franchise.html" target="_blank" rel="noopener" aria-label="フランチャイズをご希望の方（別タブで開く）">
+        フランチャイズをご希望の方 <svg class="nav-franchise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 3H3v18h18v-6M15 3h6v6m0-6L9 15"/>
+        </svg>
+        <small lang="en">Franchise</small>
+      </a>
+      <a class="nav-label" href="business.html">事業紹介 <small lang="en">Business</small></a>
+      <a class="nav-label" href="concept.html">企業理念 <small lang="en">Philosophy</small></a>
+      <a class="nav-label" href="company.html">会社概要 <small lang="en">Company</small></a>
+    </div>
+    <a class="nav-contact nav-label" href="https://line.me/R/ti/p/@597osukg" target="_blank" rel="noopener noreferrer" aria-label="お問い合わせ（LINEを別タブで開く）"><span>お問い合わせ <small lang="en">Contact</small></span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-scene">
+      <div class="hero-copy">
+        <p class="hero-kicker" lang="en">Mission</p>
+        <h1 id="hero-title">日本の<br>食料自給率を、<br><span>1%</span>引き上げる。</h1>
+      </div>
+      <div class="hero-gallery">
+        <div class="hero-track">
+          <div class="hero-photos">
+            <img src="hero/sliced-beef.jpg" alt="器に盛り付けた薄切り肉">
+            <img class="hero-photo-tomato" src="hero/tomato-harvest.jpg" alt="トマトを収穫する人と野菜のかご">
+            <img class="hero-photo-fishing" src="hero/fishing-boat.jpg" alt="漁船の上で網を扱う漁師">
+            <img src="hero/plating.jpg" alt="料理を皿に盛り付ける料理人">
+            <img src="hero/spinach.jpg" alt="ほうれん草の葉">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="food-row" aria-hidden="true">
+      <img class="food food-meat" src="food/meat.svg" alt="" width="271" height="153">
+      <img class="food food-vegetables" src="food/vegetables.svg" alt="" width="205" height="193">
+      <img class="food food-banana" src="food/banana.svg" alt="" width="205" height="237">
+      <img class="food food-fish" src="food/fish.svg" alt="" width="275" height="100">
+    </div>
+    <div class="hero-wordmark" aria-hidden="true">
+      <svg class="wordmark-relief" viewBox="0 0 612 184" width="612" height="184" aria-hidden="true">
+        <defs>
+          <filter id="wordmark-engraving" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="soft-edge"/>
+            <feOffset in="soft-edge" dx="1.4" dy="2.3" result="shade-offset"/>
+            <feComposite in="SourceAlpha" in2="shade-offset" operator="out" result="shade-edge"/>
+            <feOffset in="soft-edge" dx="-1.1" dy="-1.5" result="light-offset"/>
+            <feComposite in="SourceAlpha" in2="light-offset" operator="out" result="light-edge"/>
+            <feFlood flood-color="#eaeaea" result="face-color"/>
+            <feComposite in="face-color" in2="SourceAlpha" operator="in" result="face"/>
+            <feFlood flood-color="#55585b" flood-opacity=".27" result="shade-color"/>
+            <feComposite in="shade-color" in2="shade-edge" operator="in" result="shade"/>
+            <feFlood flood-color="#fff" flood-opacity=".9" result="light-color"/>
+            <feComposite in="light-color" in2="light-edge" operator="in" result="light"/>
+            <feMerge>
+              <feMergeNode in="face"/>
+              <feMergeNode in="shade"/>
+              <feMergeNode in="light"/>
+            </feMerge>
+          </filter>
+        </defs>
+        <image href="logo-white.webp" width="612" height="184" filter="url(#wordmark-engraving)"/>
+      </svg>
+      <img class="wordmark-color" src="logo.webp" alt="" width="612" height="184">
+    </div>
+    <div class="hero-bottom">
+      <a class="scroll" href="#about" aria-label="SCROLL 私たちについてへ">
+        <span class="scroll-label" aria-hidden="true">SCROLL</span>
+        <span class="scroll-track" aria-hidden="true"></span>
+        <span class="scroll-arrow" aria-hidden="true"></span>
+      </a>
+    </div>
+  </section>
+  <section class="about section-pad" id="about" aria-labelledby="about-title">
+    <div class="about-inner">
+      <div class="about-copy">
+        <h2 id="about-title">食べに行きたくなる。<br>その先に、日本の食を。</h2>
+        <p>現在のわたしたちは、SNSを通じて、飲食店の魅力を伝え、人が店を訪れるきっかけをつくっています。</p>
+        <p>一皿のおいしさの背景には、料理をつくる人と、食材を育てる人がいます。私たちは、これまで培ってきた発信力と飲食店とのつながりを活かし、日本の食材やつくり手の魅力に出会える機会を増やしていきます。</p>
+        <p>「あのお店に行ってみたい」から、「この食材をまた食べたい」へ。私たちは、飲食店を起点に、日本の食材が選ばれる機会を広げていきます。</p>
+        <p><a href="concept.html" style="color:inherit;text-decoration:underline;text-underline-offset:6px">私たちの理念</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="metrics" aria-labelledby="metrics-title">
+    <header class="metrics-heading">
+      <h2 id="metrics-title" lang="en">Influence by the Numbers</h2>
+    </header>
+    <div class="metrics-grid">
+      <div class="metrics-card metrics-card--reach">
+        <dl class="metrics-copy">
+          <dt>総再生回数</dt>
+          <dd><strong>約1億</strong>再生</dd>
+        </dl>
+        <img src="metrics/views-clapper-hd.webp" alt="" width="1024" height="1024" loading="lazy">
+      </div>
+      <div class="metrics-card metrics-card--likes">
+        <dl class="metrics-copy">
+          <dt>総いいね数</dt>
+          <dd>約<strong>4,500,000</strong>件</dd>
+        </dl>
+        <img src="metrics/likes-hd.webp" alt="" width="1024" height="1024" loading="lazy">
+      </div>
+      <div class="metrics-card metrics-card--followers">
+        <dl class="metrics-copy">
+          <dt>総フォロワー</dt>
+          <dd>約<strong>1,000,000</strong>人</dd>
+        </dl>
+        <img src="metrics/followers-hd.webp" alt="" width="1024" height="1024" loading="lazy">
+      </div>
+      <div class="metrics-card metrics-card--posts">
+        <dl class="metrics-copy">
+          <dt>総投稿数</dt>
+          <dd>約<strong>9,200</strong>件</dd>
+        </dl>
+        <img src="metrics/posts-hd.webp" alt="" width="1024" height="1024" loading="lazy">
+      </div>
+      <div class="metrics-card metrics-card--accounts">
+        <dl class="metrics-copy">
+          <dt>取扱アカウント数</dt>
+          <dd><strong>5</strong>件</dd>
+        </dl>
+        <img src="metrics/accounts-hd.webp" alt="" width="1024" height="1024" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <section class="showcase" aria-label="KO&amp;COのSNSアカウント">
+    <div class="showcase-controls">
+      <div class="showcase-pages" role="group" aria-label="カードを選択"></div>
+      <button class="showcase-toggle" type="button" aria-label="自動切り替えを停止">Ⅱ</button>
+    </div>
+    <div class="showcase-stage">
+      <button type="button" class="showcase-card" data-account-name="こーきめん😋" data-followers="20" data-all-platforms aria-label="こーきめん😋のカードを表示"><img src="accounts/kokimen-hd.webp" alt="" loading="lazy"></button>
+      <button type="button" class="showcase-card" data-account-name="関西グルメ観光" data-followers="40" aria-label="関西グルメ観光のカードを表示"><img src="accounts/kansai-hd.webp" alt="" loading="lazy"></button>
+      <button type="button" class="showcase-card" data-account-name="京都グルメ観光" data-followers="21" aria-label="京都グルメ観光のカードを表示"><img src="accounts/kyoto-hd.webp" alt="" loading="lazy"></button>
+      <button type="button" class="showcase-card" data-account-name="MEAT JAPAN" data-followers="12" aria-label="MEAT JAPANのカードを表示"><img src="accounts/meat-japan-hd.webp" alt="" loading="lazy"></button>
+      <button type="button" class="showcase-card" data-account-name="東京グルメ観光" data-followers="7" aria-label="東京グルメ観光のカードを表示"><img src="accounts/tokyo-hd.webp" alt="" loading="lazy"></button>
+    </div>
+    <div class="showcase-copy">
+      <h2 id="showcase-title">こーきめん😋</h2>
+    </div>
+    <p class="showcase-followers">総フォロワー数 <strong>約<span id="showcase-count">20</span><span class="showcase-followers-unit">万人</span></strong></p>
+    <ul class="showcase-platforms" aria-label="SNS対応状況">
+      <li><img src="platforms/instagram.webp" data-platform="instagram" data-platform-name="Instagram" width="128" height="128" alt="Instagram（対応）"></li>
+      <li><img src="platforms/tiktok.webp" data-platform="tiktok" data-platform-name="TikTok" width="128" height="128" alt="TikTok（対応）"></li>
+      <li><img src="platforms/youtube.webp" data-platform="youtube" data-platform-name="YouTube" width="128" height="128" alt="YouTube（対応）"></li>
+      <li><img src="platforms/facebook.webp" data-platform="facebook" data-platform-name="Facebook" width="128" height="128" alt="Facebook（対応）"></li>
+      <li><img src="platforms/line-voom.webp" data-platform="line-voom" data-platform-name="LINE VOOM" data-limited width="128" height="128" alt="LINE VOOM（対応）"></li>
+      <li><img src="platforms/xiaohongshu.webp" data-platform="xiaohongshu" data-platform-name="小紅書（RED）" data-limited width="128" height="128" alt="小紅書（RED）（対応）"></li>
+      <li><img src="platforms/lemon8.webp" data-platform="lemon8" data-platform-name="Lemon8" data-limited width="128" height="128" alt="Lemon8（対応）"></li>
+    </ul>
+  </section>
+  <section class="instagram-feed" id="instagram" aria-labelledby="instagram-title">
+    <div class="instagram-inner">
+      <header class="instagram-heading">
+        <h2 id="instagram-title" lang="en">Instagram Reels</h2>
+      </header>
+      <div class="instagram-layout">
+        <aside class="instagram-sidebar" aria-label="Instagramアカウント">
+          <h3><span class="instagram-desktop-label">アカウントを選ぶ</span><span class="instagram-mobile-label">見たいアカウントを選ぶ</span></h3>
+          <p class="instagram-account-hint">選ぶと下の動画が切り替わります</p>
+          <div class="instagram-accounts" role="group" aria-label="Instagramアカウントを選択"></div>
+        </aside>
+        <div class="instagram-panel" id="instagram-account-panel" aria-label="選択中のアカウント">
+          <div class="instagram-profile">
+            <div class="instagram-profile-avatar">
+              <img class="instagram-avatar" src="accounts/kokimen-hd.webp" alt="" width="60" height="60">
+              <img class="instagram-badge" src="platforms/instagram.webp" alt="" width="20" height="20">
+            </div>
+            <div class="instagram-identity">
+              <h3 class="instagram-name" aria-live="polite">こーきめん😋</h3>
+              <p class="instagram-handle" hidden></p>
+            </div>
+            <dl class="instagram-stats">
+              <div><dt>フォロワー</dt><dd data-stat="followers">—</dd></div>
+              <div><dt>フォロー中</dt><dd data-stat="following">—</dd></div>
+              <div><dt>投稿数</dt><dd data-stat="posts">—</dd></div>
+            </dl>
+            <a class="instagram-profile-link" target="_blank" rel="noopener noreferrer" hidden>Instagramで見る <span aria-hidden="true">↗</span></a>
+            <p class="instagram-bio" hidden></p>
+          </div>
+          <p class="instagram-status" role="status">Instagramのリールは準備中です。</p>
+          <h4 class="instagram-reels-title" aria-live="polite">こーきめんのリール</h4>
+          <div class="instagram-gallery" hidden>
+            <div class="instagram-reels" id="instagram-reel-list"></div>
+            <button type="button" class="instagram-arrow instagram-prev" aria-label="前のリール" aria-controls="instagram-reel-list" hidden>‹</button>
+            <button type="button" class="instagram-arrow instagram-next" aria-label="次のリール" aria-controls="instagram-reel-list" hidden>›</button>
+          </div>
+          <div class="instagram-pagination" role="group" aria-label="リール一覧のページ"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="has-legal-links home-footer"><a href="./" class="brand"><img src="logo-white.webp" alt="KO&amp;CO" width="612" height="184"></a><p>日本の食料自給率を、1%引き上げる。</p><nav aria-label="フッターナビゲーション"><a href="business.html">事業紹介</a><a href="concept.html">企業理念</a><a href="company.html">会社概要</a><a href="#top">ページの先頭へ</a></nav><nav class="footer-legal" aria-label="規約・ポリシー"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a><a href="tokusho.html">特定商取引法に基づく表記</a></nav><small>© KO&amp;CO</small></footer>
+</body>
+</html>

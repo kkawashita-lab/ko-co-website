@@ -1,0 +1,22 @@
+.legal-page{background:#f3f3f3}
+.legal-document{padding:64px var(--content-inset) 90px}
+.legal-document>.wrap{width:min(960px,100%);margin:auto;padding:54px 64px 64px;background:#fff;border-radius:4px}
+.legal-document .page-head{margin-bottom:42px;padding-bottom:30px;border-bottom:1px solid #dedede}
+.legal-document .en{color:#347444;font:600 12px/1.6 Arial,sans-serif;letter-spacing:.15em;margin-bottom:14px}
+.legal-document h1{font-size:clamp(25px,3vw,36px);line-height:1.55;letter-spacing:.025em;font-weight:750;overflow-wrap:anywhere}
+.legal-document .date{font-size:13px;color:#777;margin-top:18px}
+.legal-document p,.legal-document li,.legal-document td{font-size:15px;line-height:2;overflow-wrap:anywhere}
+.legal-document .lead{margin-top:18px;color:#555}
+.legal-document .doc-section+.doc-section,.legal-document .tokusho-section{margin-top:36px}
+.legal-document h2{font-size:20px;line-height:1.7;font-weight:700;margin:0 0 14px;letter-spacing:.02em}
+.legal-document p+p{margin-top:14px}
+.legal-document ol,.legal-document ul{margin:14px 0;padding-left:1.8em;list-style:revert}
+.legal-document li+li{margin-top:7px}
+.legal-document li ol,.legal-document li ul{margin-block:8px}
+.legal-document a{color:#0757a5;text-decoration:underline;text-underline-offset:3px}
+.legal-document table{width:100%;table-layout:fixed;border-collapse:collapse}
+.legal-document th,.legal-document td{padding:18px 20px;text-align:left;vertical-align:top;border:1px solid #dedede}
+.legal-document th{width:27%;background:#f4f5f3;font-size:14px;line-height:1.9;font-weight:600;overflow-wrap:anywhere}
+.legal-document .note{margin-top:28px;color:#666;font-size:13px}
+@media(max-width:820px){.legal-page .legal-document{padding:110px 20px 56px}.legal-document>.wrap{padding:36px 24px 44px}.legal-document .page-head{margin-bottom:30px}.legal-document h2{font-size:18px}}
+@media(max-width:480px){.legal-page .legal-document{padding-inline:16px}.legal-document>.wrap{padding:28px 18px 36px}.legal-document p,.legal-document li,.legal-document td{font-size:14px;line-height:1.9}.legal-document th,.legal-document td{padding:14px 12px}.legal-document th{width:30%;font-size:13px}}
